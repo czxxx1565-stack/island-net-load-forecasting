@@ -1,0 +1,11 @@
+# Core numerical stack, Python 3.9.23. Install the matching PyTorch build
+# for your accelerator separately if the default wheel is unsuitable.
+numpy==1.26.3
+pandas==2.3.3
+scipy==1.13.1
+torch==2.8.0
+xgboost==2.0.3
+matplotlib==3.9.2
+Pillow==11.0.0
+fonttools==4.60.1
+

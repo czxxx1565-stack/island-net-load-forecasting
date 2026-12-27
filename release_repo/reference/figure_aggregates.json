@@ -1,0 +1,3099 @@
+{
+  "t01_metrics_by_horizon": [
+    {
+      "Table": 4,
+      "Manuscript row label": "Persistence",
+      "month": 7,
+      "method": "Persistence",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 81.83043663056729
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Persistence",
+      "month": 7,
+      "method": "Persistence",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 160.42181272504752
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Persistence",
+      "month": 7,
+      "method": "Persistence",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 379.52904954995904
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Persistence",
+      "month": 7,
+      "method": "Persistence",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 496.1319546248618
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Persistence",
+      "month": 7,
+      "method": "Persistence",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 138.95205211228276
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Daily persistence",
+      "month": 7,
+      "method": "Previous day",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 138.4896033261686
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Daily persistence",
+      "month": 7,
+      "method": "Previous day",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 138.49335896679776
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Daily persistence",
+      "month": 7,
+      "method": "Previous day",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 138.5117784355161
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Daily persistence",
+      "month": 7,
+      "method": "Previous day",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 138.51270301349211
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Daily persistence",
+      "month": 7,
+      "method": "Previous day",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 161.58021047793798
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Weekly persistence",
+      "month": 7,
+      "method": "Previous week",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 129.18041857736955
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Weekly persistence",
+      "month": 7,
+      "method": "Previous week",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 129.18745262525331
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Weekly persistence",
+      "month": 7,
+      "method": "Previous week",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 129.17298016059905
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Weekly persistence",
+      "month": 7,
+      "method": "Previous week",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 129.15713955130852
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Weekly persistence",
+      "month": 7,
+      "method": "Previous week",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 129.04294078234088
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Direct XGBoost (same correction)",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 77.37007524188991
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Direct XGBoost (same correction)",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 92.19916682168393
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Direct XGBoost (same correction)",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 124.31139865168669
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Direct XGBoost (same correction)",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 138.22603564018416
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Direct XGBoost (same correction)",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.90295395979378
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 75.39649999609706
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 89.75782614594048
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 103.70951909466127
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 101.04335879860976
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.4769966223043
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "PatchTST",
+      "month": 7,
+      "method": "PatchTST",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 84.84187960176841
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "PatchTST",
+      "month": 7,
+      "method": "PatchTST",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 96.0110392679435
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "PatchTST",
+      "month": 7,
+      "method": "PatchTST",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 118.42545313070418
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "PatchTST",
+      "month": 7,
+      "method": "PatchTST",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 115.5782403402967
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "PatchTST",
+      "month": 7,
+      "method": "PatchTST",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 113.25868853425165
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "TimesNet",
+      "month": 7,
+      "method": "TimesNet",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 97.67664900133232
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "TimesNet",
+      "month": 7,
+      "method": "TimesNet",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 106.12328406678066
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "TimesNet",
+      "month": 7,
+      "method": "TimesNet",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 112.04138115923872
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "TimesNet",
+      "month": 7,
+      "method": "TimesNet",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 111.28489527660737
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "TimesNet",
+      "month": 7,
+      "method": "TimesNet",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 115.41679548121022
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "iTransformer",
+      "month": 7,
+      "method": "iTransformer",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 84.96980382623035
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "iTransformer",
+      "month": 7,
+      "method": "iTransformer",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 98.1382265291895
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "iTransformer",
+      "month": 7,
+      "method": "iTransformer",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 113.55416040075013
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "iTransformer",
+      "month": 7,
+      "method": "iTransformer",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 108.2965243933791
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "iTransformer",
+      "month": 7,
+      "method": "iTransformer",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 109.15173376211496
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.26556240225574
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.8935181933954
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 99.60902441478837
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.31217894184373
+    },
+    {
+      "Table": 4,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.99680480289365
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.26556240225574
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.8935181933954
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 99.60902441478837
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.31217894184373
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Fusion model",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.99680480289365
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without E3",
+      "month": 7,
+      "method": "Without E3",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 70.211261602918
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without E3",
+      "month": 7,
+      "method": "Without E3",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 88.34808631198382
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without E3",
+      "month": 7,
+      "method": "Without E3",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 100.96062386121886
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without E3",
+      "month": 7,
+      "method": "Without E3",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.98807937916048
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without E3",
+      "month": 7,
+      "method": "Without E3",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.6706418325532
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without online correction",
+      "month": 7,
+      "method": "Without online correction",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.57237215727184
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without online correction",
+      "month": 7,
+      "method": "Without online correction",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.69749195425098
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without online correction",
+      "month": 7,
+      "method": "Without online correction",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 98.3352214888858
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without online correction",
+      "month": 7,
+      "method": "Without online correction",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.43789650968483
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Without online correction",
+      "month": 7,
+      "method": "Without online correction",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 105.16966780700285
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Equal weights",
+      "month": 7,
+      "method": "Equal weights",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 70.18716021145855
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Equal weights",
+      "month": 7,
+      "method": "Equal weights",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.87172554889217
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Equal weights",
+      "month": 7,
+      "method": "Equal weights",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 101.24906118350624
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Equal weights",
+      "month": 7,
+      "method": "Equal weights",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.80542561163578
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Equal weights",
+      "month": 7,
+      "method": "Equal weights",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.30706873780849
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Rolling residual branch",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 70.7331241321785
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Rolling residual branch",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 93.64280772553016
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Rolling residual branch",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 109.56036245523073
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Rolling residual branch",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 111.21395987981077
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "Rolling residual branch",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 108.32924578778488
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 75.39649999609706
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 89.75782614594048
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 103.70951909466127
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 101.04335879860976
+    },
+    {
+      "Table": 5,
+      "Manuscript row label": "DLinear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.4769966223043
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "1",
+      "month": 7,
+      "method": "Window 1d",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2841,
+      "RMSE (kW)": 69.45547026683883
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "1",
+      "month": 7,
+      "method": "Window 1d",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2838,
+      "RMSE (kW)": 88.18816052719946
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "1",
+      "month": 7,
+      "method": "Window 1d",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2826,
+      "RMSE (kW)": 100.38692841513733
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "1",
+      "month": 7,
+      "method": "Window 1d",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2819,
+      "RMSE (kW)": 97.20521389183773
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "1",
+      "month": 7,
+      "method": "Window 1d",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2819,
+      "RMSE (kW)": 105.69921286903877
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "3",
+      "month": 7,
+      "method": "Window 3d",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.3224904700064
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "3",
+      "month": 7,
+      "method": "Window 3d",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.89740700612
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "3",
+      "month": 7,
+      "method": "Window 3d",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 100.00181811227291
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "3",
+      "month": 7,
+      "method": "Window 3d",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.78252489237533
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "3",
+      "month": 7,
+      "method": "Window 3d",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 103.66624277538138
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "7",
+      "month": 7,
+      "method": "Window 7d",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.26556240225574
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "7",
+      "month": 7,
+      "method": "Window 7d",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.8935181933954
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "7",
+      "month": 7,
+      "method": "Window 7d",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 99.60902441478837
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "7",
+      "month": 7,
+      "method": "Window 7d",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.31217894184373
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "7",
+      "month": 7,
+      "method": "Window 7d",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.99680480289365
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "14",
+      "month": 7,
+      "method": "Window 14d",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.11562939908512
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "14",
+      "month": 7,
+      "method": "Window 14d",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.8662455316306
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "14",
+      "month": 7,
+      "method": "Window 14d",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 100.36287408002892
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "14",
+      "month": 7,
+      "method": "Window 14d",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.64215650755946
+    },
+    {
+      "Table": 7,
+      "Manuscript row label": "14",
+      "month": 7,
+      "method": "Window 14d",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.78162762667701
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 30.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 79.08153891717912
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 30.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 92.83202794923506
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 30.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 128.77912445925983
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 30.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 132.34687093500153
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 30.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 127.9970956604423
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 30.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 77.53611259335375
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 30.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 95.81394850951553
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 30.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 108.14642214907113
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 30.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 107.0836557704449
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 30.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 107.23899168719687
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 30.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.46905809173222
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 30.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 89.05743848964113
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 30.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 105.04958855239288
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 30.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 100.60170609051688
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "30",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 30.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 101.48052187530692
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 60.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 78.33875521877678
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 60.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 96.68344191284503
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 60.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 119.76775425724738
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 60.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 131.99001442396386
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 60.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 123.00416049374643
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 60.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 75.572342610279
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 60.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 91.5072479204566
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 60.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 104.44247030010777
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 60.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 99.9334773212993
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 60.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.69856131411646
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 60.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 70.78913313984079
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 60.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 89.05974283124381
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 60.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 103.34141029292462
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 60.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 99.66780526201279
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "60",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 60.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 101.59290886867196
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 90.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 78.47640487346604
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 90.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 94.84535809638709
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 90.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 119.71651318412484
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 90.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 126.69249349421555
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 90.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 115.02238076622612
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 90.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 75.09177362870761
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 90.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 90.7570716640602
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 90.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 105.55410819048316
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 90.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 101.03913197915519
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 90.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.68431611393854
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 90.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.9104094241318
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 90.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 88.93830527521452
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 90.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 103.2557648437634
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 90.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 98.07414824220571
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "90",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 90.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.05535625315798
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 150.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 77.37007524188991
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 150.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 92.19916682168393
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 150.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 124.31139865168669
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 150.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 138.22603564018416
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Direct XGB",
+      "training_days": 150.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.90295395979378
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 150.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 75.39649999609706
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 150.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 89.75782614594048
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 150.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 103.70951909466127
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 150.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 101.04335879860976
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": 150.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.4769966223043
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 150.0,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.26556240225574
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 150.0,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.8935181933954
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 150.0,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 99.60902441478837
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 150.0,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.31217894184373
+    },
+    {
+      "Table": 8,
+      "Manuscript row label": "150",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": 150.0,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.99680480289365
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, residual",
+      "month": 4,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2784,
+      "RMSE (kW)": 64.26833415305377
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, residual",
+      "month": 4,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2784,
+      "RMSE (kW)": 85.0549321959815
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, residual",
+      "month": 4,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2784,
+      "RMSE (kW)": 117.13040298466503
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, residual",
+      "month": 4,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2784,
+      "RMSE (kW)": 142.4459649773139
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, residual",
+      "month": 4,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2784,
+      "RMSE (kW)": 157.81708656314814
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, linear",
+      "month": 4,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2784,
+      "RMSE (kW)": 70.88430050750593
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, linear",
+      "month": 4,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2784,
+      "RMSE (kW)": 94.43257301954277
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, linear",
+      "month": 4,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2784,
+      "RMSE (kW)": 142.6806731077801
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, linear",
+      "month": 4,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2784,
+      "RMSE (kW)": 169.52005347771382
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, linear",
+      "month": 4,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2784,
+      "RMSE (kW)": 195.6772286311968
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, fusion",
+      "month": 4,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2784,
+      "RMSE (kW)": 63.13453505962485
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, fusion",
+      "month": 4,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2784,
+      "RMSE (kW)": 82.40514170303791
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, fusion",
+      "month": 4,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2784,
+      "RMSE (kW)": 118.08413249133433
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, fusion",
+      "month": 4,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2784,
+      "RMSE (kW)": 142.3319348263981
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "April, fusion",
+      "month": 4,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2784,
+      "RMSE (kW)": 157.91266194161702
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, residual",
+      "month": 5,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2881,
+      "RMSE (kW)": 49.95710139235543
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, residual",
+      "month": 5,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2881,
+      "RMSE (kW)": 73.68118284876964
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, residual",
+      "month": 5,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2881,
+      "RMSE (kW)": 90.87525304130156
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, residual",
+      "month": 5,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2881,
+      "RMSE (kW)": 111.35556692383764
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, residual",
+      "month": 5,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2881,
+      "RMSE (kW)": 134.9060271803751
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, linear",
+      "month": 5,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2881,
+      "RMSE (kW)": 52.71588762092141
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, linear",
+      "month": 5,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2881,
+      "RMSE (kW)": 70.4998669518018
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, linear",
+      "month": 5,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2881,
+      "RMSE (kW)": 91.26293551520293
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, linear",
+      "month": 5,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2881,
+      "RMSE (kW)": 102.54504828966017
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, linear",
+      "month": 5,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2881,
+      "RMSE (kW)": 121.81764184598211
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, fusion",
+      "month": 5,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2881,
+      "RMSE (kW)": 49.50679936490587
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, fusion",
+      "month": 5,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2881,
+      "RMSE (kW)": 70.0482644662045
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, fusion",
+      "month": 5,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2881,
+      "RMSE (kW)": 86.78702717328473
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, fusion",
+      "month": 5,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2881,
+      "RMSE (kW)": 106.58414312239869
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "May, fusion",
+      "month": 5,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2881,
+      "RMSE (kW)": 124.92006673943361
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, residual",
+      "month": 6,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2785,
+      "RMSE (kW)": 47.83066748516107
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, residual",
+      "month": 6,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2785,
+      "RMSE (kW)": 68.14171684848486
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, residual",
+      "month": 6,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2785,
+      "RMSE (kW)": 89.9401307661198
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, residual",
+      "month": 6,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2785,
+      "RMSE (kW)": 120.02363228259341
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, residual",
+      "month": 6,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2785,
+      "RMSE (kW)": 80.47428432759737
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, linear",
+      "month": 6,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2785,
+      "RMSE (kW)": 48.23063962381474
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, linear",
+      "month": 6,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2785,
+      "RMSE (kW)": 65.88210924503657
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, linear",
+      "month": 6,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2785,
+      "RMSE (kW)": 79.00592845216488
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, linear",
+      "month": 6,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2785,
+      "RMSE (kW)": 84.960702535596
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, linear",
+      "month": 6,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2785,
+      "RMSE (kW)": 98.06448089462047
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, fusion",
+      "month": 6,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2785,
+      "RMSE (kW)": 46.577384938625755
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, fusion",
+      "month": 6,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2785,
+      "RMSE (kW)": 63.70656893384039
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, fusion",
+      "month": 6,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2785,
+      "RMSE (kW)": 78.5314774233414
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, fusion",
+      "month": 6,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2785,
+      "RMSE (kW)": 83.91980268705903
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "June, fusion",
+      "month": 6,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2785,
+      "RMSE (kW)": 83.70038930023816
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, residual",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 70.7331241321785
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, residual",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 93.64280772553016
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, residual",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 109.56036245523073
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, residual",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 111.21395987981077
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, residual",
+      "month": 7,
+      "method": "Rolling residual",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 108.32924578778488
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, linear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 75.39649999609706
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, linear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 89.75782614594048
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, linear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 103.70951909466127
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, linear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 101.04335879860976
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, linear",
+      "month": 7,
+      "method": "DLinear",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 104.4769966223043
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, fusion",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 1,
+      "n": 2865,
+      "RMSE (kW)": 69.26556240225574
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, fusion",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 4,
+      "n": 2865,
+      "RMSE (kW)": 87.8935181933954
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, fusion",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 16,
+      "n": 2865,
+      "RMSE (kW)": 99.60902441478837
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, fusion",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 32,
+      "n": 2865,
+      "RMSE (kW)": 96.31217894184373
+    },
+    {
+      "Table": 9,
+      "Manuscript row label": "July, fusion",
+      "month": 7,
+      "method": "Proposed",
+      "training_days": null,
+      "horizon": 96,
+      "n": 2865,
+      "RMSE (kW)": 102.99680480289365
+    }
+  ],
+  "t01_table8_means": [
+    {
+      "training_days": 30,
+      "method": "Direct XGB",
+      "RMSE (kW)": 112.20733158422357
+    },
+    {
+      "training_days": 30,
+      "method": "DLinear",
+      "RMSE (kW)": 99.16382614191643
+    },
+    {
+      "training_days": 30,
+      "method": "Proposed",
+      "RMSE (kW)": 93.131662619918
+    },
+    {
+      "training_days": 60,
+      "method": "Direct XGB",
+      "RMSE (kW)": 109.95682526131588
+    },
+    {
+      "training_days": 60,
+      "method": "DLinear",
+      "RMSE (kW)": 95.23081989325183
+    },
+    {
+      "training_days": 60,
+      "method": "Proposed",
+      "RMSE (kW)": 92.89020007893879
+    },
+    {
+      "training_days": 90,
+      "method": "Direct XGB",
+      "RMSE (kW)": 106.95063008288393
+    },
+    {
+      "training_days": 90,
+      "method": "DLinear",
+      "RMSE (kW)": 95.42528031526892
+    },
+    {
+      "training_days": 90,
+      "method": "Proposed",
+      "RMSE (kW)": 92.44679680769468
+    },
+    {
+      "training_days": 150,
+      "method": "Direct XGB",
+      "RMSE (kW)": 107.40192606304768
+    },
+    {
+      "training_days": 150,
+      "method": "DLinear",
+      "RMSE (kW)": 94.87684013152257
+    },
+    {
+      "training_days": 150,
+      "method": "Proposed",
+      "RMSE (kW)": 91.21541775103537
+    }
+  ],
+  "t03_timesnet_metrics": [
+    {
+      "horizon_steps": 1,
+      "single_RMSE_kW": 99.8481449965131,
+      "original_RMSE_kW": 97.67664900133232
+    },
+    {
+      "horizon_steps": 4,
+      "single_RMSE_kW": 109.2048176935822,
+      "original_RMSE_kW": 106.12328406678064
+    },
+    {
+      "horizon_steps": 16,
+      "single_RMSE_kW": 114.45891721395053,
+      "original_RMSE_kW": 112.04138115923872
+    },
+    {
+      "horizon_steps": 32,
+      "single_RMSE_kW": 111.33970700906757,
+      "original_RMSE_kW": 111.28489527660737
+    },
+    {
+      "horizon_steps": 96,
+      "single_RMSE_kW": 116.43357208439191,
+      "original_RMSE_kW": 115.41679548121022
+    }
+  ],
+  "t09_baseline_metrics": [
+    {
+      "horizon": 1,
+      "method": "Seasonal ETS",
+      "RMSE": 81.11678165977435
+    },
+    {
+      "horizon": 4,
+      "method": "Seasonal ETS",
+      "RMSE": 107.13773558603965
+    },
+    {
+      "horizon": 16,
+      "method": "Seasonal ETS",
+      "RMSE": 168.7759137809877
+    },
+    {
+      "horizon": 32,
+      "method": "Seasonal ETS",
+      "RMSE": 215.64959712258963
+    },
+    {
+      "horizon": 96,
+      "method": "Seasonal ETS",
+      "RMSE": 135.1353128341709
+    },
+    {
+      "horizon": 1,
+      "method": "Direct XGB + DLinear (50/50)",
+      "RMSE": 73.579767826627
+    },
+    {
+      "horizon": 4,
+      "method": "Direct XGB + DLinear (50/50)",
+      "RMSE": 86.11944867724765
+    },
+    {
+      "horizon": 16,
+      "method": "Direct XGB + DLinear (50/50)",
+      "RMSE": 102.66355868557969
+    },
+    {
+      "horizon": 32,
+      "method": "Direct XGB + DLinear (50/50)",
+      "RMSE": 103.56719107037338
+    },
+    {
+      "horizon": 96,
+      "method": "Direct XGB + DLinear (50/50)",
+      "RMSE": 99.09751388299212
+    }
+  ],
+  "t05_march_metrics": [
+    {
+      "horizon": 1,
+      "method": "residual",
+      "RMSE": 53.46124554668472
+    },
+    {
+      "horizon": 1,
+      "method": "linear",
+      "RMSE": 111.71950456608602
+    },
+    {
+      "horizon": 1,
+      "method": "fusion",
+      "RMSE": 53.434970647067075
+    },
+    {
+      "horizon": 4,
+      "method": "residual",
+      "RMSE": 105.73674831704841
+    },
+    {
+      "horizon": 4,
+      "method": "linear",
+      "RMSE": 130.27394116022333
+    },
+    {
+      "horizon": 4,
+      "method": "fusion",
+      "RMSE": 104.21824226695804
+    },
+    {
+      "horizon": 16,
+      "method": "residual",
+      "RMSE": 196.92790762078195
+    },
+    {
+      "horizon": 16,
+      "method": "linear",
+      "RMSE": 170.7536285256527
+    },
+    {
+      "horizon": 16,
+      "method": "fusion",
+      "RMSE": 166.81718084423179
+    },
+    {
+      "horizon": 32,
+      "method": "residual",
+      "RMSE": 227.5204907546927
+    },
+    {
+      "horizon": 32,
+      "method": "linear",
+      "RMSE": 199.14307762268794
+    },
+    {
+      "horizon": 32,
+      "method": "fusion",
+      "RMSE": 196.27222762476796
+    },
+    {
+      "horizon": 96,
+      "method": "residual",
+      "RMSE": 215.27231307842135
+    },
+    {
+      "horizon": 96,
+      "method": "linear",
+      "RMSE": 248.46773351751187
+    },
+    {
+      "horizon": 96,
+      "method": "fusion",
+      "RMSE": 208.44379508479798
+    }
+  ],
+  "t05_weight_drift": [
+    {
+      "month": 4,
+      "horizon": 1,
+      "validation_lambda": 0.875,
+      "test_grid_lambda": 0.7,
+      "drift": -0.17500000000000004,
+      "fixed_RMSE": 63.13453505962485,
+      "adaptive_RMSE": 62.70487867931859,
+      "residual_RMSE": 64.26833415305377,
+      "linear_RMSE": 70.88430050750593
+    },
+    {
+      "month": 4,
+      "horizon": 4,
+      "validation_lambda": 0.675,
+      "test_grid_lambda": 0.675,
+      "drift": 0.0,
+      "fixed_RMSE": 82.40514170303791,
+      "adaptive_RMSE": 82.70265093625817,
+      "residual_RMSE": 85.0549321959815,
+      "linear_RMSE": 94.43257301954277
+    },
+    {
+      "month": 4,
+      "horizon": 16,
+      "validation_lambda": 0.55,
+      "test_grid_lambda": 0.8,
+      "drift": 0.25,
+      "fixed_RMSE": 118.08413249133433,
+      "adaptive_RMSE": 116.57969728838711,
+      "residual_RMSE": 117.13040298466503,
+      "linear_RMSE": 142.6806731077801
+    },
+    {
+      "month": 4,
+      "horizon": 32,
+      "validation_lambda": 0.475,
+      "test_grid_lambda": 0.725,
+      "drift": 0.25,
+      "fixed_RMSE": 142.3319348263981,
+      "adaptive_RMSE": 139.78938612006857,
+      "residual_RMSE": 142.4459649773139,
+      "linear_RMSE": 169.52005347771382
+    },
+    {
+      "month": 4,
+      "horizon": 96,
+      "validation_lambda": 0.55,
+      "test_grid_lambda": 0.775,
+      "drift": 0.22499999999999998,
+      "fixed_RMSE": 157.91266194161702,
+      "adaptive_RMSE": 154.97991835893887,
+      "residual_RMSE": 157.81708656314814,
+      "linear_RMSE": 195.6772286311968
+    },
+    {
+      "month": 5,
+      "horizon": 1,
+      "validation_lambda": 0.425,
+      "test_grid_lambda": 0.675,
+      "drift": 0.25000000000000006,
+      "fixed_RMSE": 49.50679936490587,
+      "adaptive_RMSE": 49.337269033295335,
+      "residual_RMSE": 49.95710139235543,
+      "linear_RMSE": 52.71588762092141
+    },
+    {
+      "month": 5,
+      "horizon": 4,
+      "validation_lambda": 0.7,
+      "test_grid_lambda": 0.375,
+      "drift": -0.32499999999999996,
+      "fixed_RMSE": 70.0482644662045,
+      "adaptive_RMSE": 69.31224166069694,
+      "residual_RMSE": 73.68118284876964,
+      "linear_RMSE": 70.4998669518018
+    },
+    {
+      "month": 5,
+      "horizon": 16,
+      "validation_lambda": 0.7,
+      "test_grid_lambda": 0.5,
+      "drift": -0.19999999999999996,
+      "fixed_RMSE": 86.78702717328473,
+      "adaptive_RMSE": 86.31015411633312,
+      "residual_RMSE": 90.87525304130156,
+      "linear_RMSE": 91.26293551520293
+    },
+    {
+      "month": 5,
+      "horizon": 32,
+      "validation_lambda": 0.85,
+      "test_grid_lambda": 0.35,
+      "drift": -0.5,
+      "fixed_RMSE": 106.58414312239869,
+      "adaptive_RMSE": 100.89058398747434,
+      "residual_RMSE": 111.35556692383764,
+      "linear_RMSE": 102.54504828966017
+    },
+    {
+      "month": 5,
+      "horizon": 96,
+      "validation_lambda": 0.75,
+      "test_grid_lambda": 0.325,
+      "drift": -0.425,
+      "fixed_RMSE": 124.92006673943361,
+      "adaptive_RMSE": 121.4994142706641,
+      "residual_RMSE": 134.9060271803751,
+      "linear_RMSE": 121.81764184598211
+    },
+    {
+      "month": 6,
+      "horizon": 1,
+      "validation_lambda": 0.725,
+      "test_grid_lambda": 0.525,
+      "drift": -0.19999999999999996,
+      "fixed_RMSE": 46.577384938625755,
+      "adaptive_RMSE": 46.53583073226268,
+      "residual_RMSE": 47.83066748516107,
+      "linear_RMSE": 48.23063962381474
+    },
+    {
+      "month": 6,
+      "horizon": 4,
+      "validation_lambda": 0.425,
+      "test_grid_lambda": 0.4,
+      "drift": -0.024999999999999967,
+      "fixed_RMSE": 63.70656893384039,
+      "adaptive_RMSE": 63.945628544328116,
+      "residual_RMSE": 68.14171684848486,
+      "linear_RMSE": 65.88210924503657
+    },
+    {
+      "month": 6,
+      "horizon": 16,
+      "validation_lambda": 0.55,
+      "test_grid_lambda": 0.3,
+      "drift": -0.25000000000000006,
+      "fixed_RMSE": 78.5314774233414,
+      "adaptive_RMSE": 77.13114115187257,
+      "residual_RMSE": 89.9401307661198,
+      "linear_RMSE": 79.00592845216488
+    },
+    {
+      "month": 6,
+      "horizon": 32,
+      "validation_lambda": 0.3,
+      "test_grid_lambda": 0.175,
+      "drift": -0.125,
+      "fixed_RMSE": 83.91980268705903,
+      "adaptive_RMSE": 84.22409434952968,
+      "residual_RMSE": 120.02363228259341,
+      "linear_RMSE": 84.960702535596
+    },
+    {
+      "month": 6,
+      "horizon": 96,
+      "validation_lambda": 0.575,
+      "test_grid_lambda": 0.975,
+      "drift": 0.4,
+      "fixed_RMSE": 83.70038930023816,
+      "adaptive_RMSE": 81.4381679712641,
+      "residual_RMSE": 80.47428432759737,
+      "linear_RMSE": 98.06448089462047
+    },
+    {
+      "month": 7,
+      "horizon": 1,
+      "validation_lambda": 0.675,
+      "test_grid_lambda": 0.675,
+      "drift": 0.0,
+      "fixed_RMSE": 69.26556240225574,
+      "adaptive_RMSE": 69.82573461761174,
+      "residual_RMSE": 70.7331241321785,
+      "linear_RMSE": 75.39649999609706
+    },
+    {
+      "month": 7,
+      "horizon": 4,
+      "validation_lambda": 0.45,
+      "test_grid_lambda": 0.375,
+      "drift": -0.07500000000000001,
+      "fixed_RMSE": 87.8935181933954,
+      "adaptive_RMSE": 88.16901961450748,
+      "residual_RMSE": 93.64280772553016,
+      "linear_RMSE": 89.75782614594048
+    },
+    {
+      "month": 7,
+      "horizon": 16,
+      "validation_lambda": 0.45,
+      "test_grid_lambda": 0.4,
+      "drift": -0.04999999999999999,
+      "fixed_RMSE": 99.60902441478837,
+      "adaptive_RMSE": 99.6712236890278,
+      "residual_RMSE": 109.56036245523073,
+      "linear_RMSE": 103.70951909466127
+    },
+    {
+      "month": 7,
+      "horizon": 32,
+      "validation_lambda": 0.5,
+      "test_grid_lambda": 0.375,
+      "drift": -0.125,
+      "fixed_RMSE": 96.31217894184373,
+      "adaptive_RMSE": 96.84449426037075,
+      "residual_RMSE": 111.21395987981077,
+      "linear_RMSE": 101.04335879860976
+    },
+    {
+      "month": 7,
+      "horizon": 96,
+      "validation_lambda": 0.775,
+      "test_grid_lambda": 0.425,
+      "drift": -0.35000000000000003,
+      "fixed_RMSE": 102.99680480289365,
+      "adaptive_RMSE": 101.78772439368551,
+      "residual_RMSE": 108.32924578778488,
+      "linear_RMSE": 104.4769966223043
+    }
+  ],
+  "t10_channel_errors": [
+    {
+      "horizon": 1,
+      "channel": "p1",
+      "rmse_kw": 43.96114047433618,
+      "variance_kw2": 1931.4088080569759
+    },
+    {
+      "horizon": 1,
+      "channel": "p2",
+      "rmse_kw": 44.914253421412035,
+      "variance_kw2": 1951.7300286107832
+    },
+    {
+      "horizon": 1,
+      "channel": "p3",
+      "rmse_kw": 17.06074422202056,
+      "variance_kw2": 278.5193797316098
+    },
+    {
+      "horizon": 4,
+      "channel": "p1",
+      "rmse_kw": 64.6043668535286,
+      "variance_kw2": 4059.345852663478
+    },
+    {
+      "horizon": 4,
+      "channel": "p2",
+      "rmse_kw": 58.350599787957336,
+      "variance_kw2": 3155.2013978946006
+    },
+    {
+      "horizon": 4,
+      "channel": "p3",
+      "rmse_kw": 16.149477469518104,
+      "variance_kw2": 258.0824809462037
+    },
+    {
+      "horizon": 16,
+      "channel": "p1",
+      "rmse_kw": 115.0994197452456,
+      "variance_kw2": 12793.187206054148
+    },
+    {
+      "horizon": 16,
+      "channel": "p2",
+      "rmse_kw": 85.36718013476826,
+      "variance_kw2": 6038.002124176324
+    },
+    {
+      "horizon": 16,
+      "channel": "p3",
+      "rmse_kw": 19.651685285080863,
+      "variance_kw2": 339.8042609670552
+    },
+    {
+      "horizon": 32,
+      "channel": "p1",
+      "rmse_kw": 106.03700911776846,
+      "variance_kw2": 10805.02261299387
+    },
+    {
+      "horizon": 32,
+      "channel": "p2",
+      "rmse_kw": 106.7808093292001,
+      "variance_kw2": 8368.984819933763
+    },
+    {
+      "horizon": 32,
+      "channel": "p3",
+      "rmse_kw": 17.231217987798246,
+      "variance_kw2": 277.7846776153799
+    },
+    {
+      "horizon": 96,
+      "channel": "p1",
+      "rmse_kw": 90.99799954065483,
+      "variance_kw2": 8263.893083107112
+    },
+    {
+      "horizon": 96,
+      "channel": "p2",
+      "rmse_kw": 73.46587556733297,
+      "variance_kw2": 4604.796563081947
+    },
+    {
+      "horizon": 96,
+      "channel": "p3",
+      "rmse_kw": 15.258178672988006,
+      "variance_kw2": 221.41118198568597
+    }
+  ],
+  "t10_error_covariance": [
+    {
+      "horizon": 1,
+      "row": "p1",
+      "column": "p1",
+      "error_covariance_kw2": 1931.4088080569759
+    },
+    {
+      "horizon": 1,
+      "row": "p1",
+      "column": "p2",
+      "error_covariance_kw2": 428.81628808493883
+    },
+    {
+      "horizon": 1,
+      "row": "p1",
+      "column": "p3",
+      "error_covariance_kw2": 87.98017329759091
+    },
+    {
+      "horizon": 1,
+      "row": "p2",
+      "column": "p1",
+      "error_covariance_kw2": 428.81628808493883
+    },
+    {
+      "horizon": 1,
+      "row": "p2",
+      "column": "p2",
+      "error_covariance_kw2": 1951.7300286107832
+    },
+    {
+      "horizon": 1,
+      "row": "p2",
+      "column": "p3",
+      "error_covariance_kw2": 33.6052902560915
+    },
+    {
+      "horizon": 1,
+      "row": "p3",
+      "column": "p1",
+      "error_covariance_kw2": 87.98017329759091
+    },
+    {
+      "horizon": 1,
+      "row": "p3",
+      "column": "p2",
+      "error_covariance_kw2": 33.6052902560915
+    },
+    {
+      "horizon": 1,
+      "row": "p3",
+      "column": "p3",
+      "error_covariance_kw2": 278.5193797316098
+    },
+    {
+      "horizon": 4,
+      "row": "p1",
+      "column": "p1",
+      "error_covariance_kw2": 4059.345852663478
+    },
+    {
+      "horizon": 4,
+      "row": "p1",
+      "column": "p2",
+      "error_covariance_kw2": 1113.1406032225095
+    },
+    {
+      "horizon": 4,
+      "row": "p1",
+      "column": "p3",
+      "error_covariance_kw2": 146.78003737666018
+    },
+    {
+      "horizon": 4,
+      "row": "p2",
+      "column": "p1",
+      "error_covariance_kw2": 1113.1406032225095
+    },
+    {
+      "horizon": 4,
+      "row": "p2",
+      "column": "p2",
+      "error_covariance_kw2": 3155.2013978946006
+    },
+    {
+      "horizon": 4,
+      "row": "p2",
+      "column": "p3",
+      "error_covariance_kw2": 79.59040250836729
+    },
+    {
+      "horizon": 4,
+      "row": "p3",
+      "column": "p1",
+      "error_covariance_kw2": 146.78003737666018
+    },
+    {
+      "horizon": 4,
+      "row": "p3",
+      "column": "p2",
+      "error_covariance_kw2": 79.59040250836729
+    },
+    {
+      "horizon": 4,
+      "row": "p3",
+      "column": "p3",
+      "error_covariance_kw2": 258.0824809462037
+    },
+    {
+      "horizon": 16,
+      "row": "p1",
+      "column": "p1",
+      "error_covariance_kw2": 12793.187206054148
+    },
+    {
+      "horizon": 16,
+      "row": "p1",
+      "column": "p2",
+      "error_covariance_kw2": 914.8081021387331
+    },
+    {
+      "horizon": 16,
+      "row": "p1",
+      "column": "p3",
+      "error_covariance_kw2": -43.235663809414426
+    },
+    {
+      "horizon": 16,
+      "row": "p2",
+      "column": "p1",
+      "error_covariance_kw2": 914.8081021387331
+    },
+    {
+      "horizon": 16,
+      "row": "p2",
+      "column": "p2",
+      "error_covariance_kw2": 6038.002124176324
+    },
+    {
+      "horizon": 16,
+      "row": "p2",
+      "column": "p3",
+      "error_covariance_kw2": 183.47826094231928
+    },
+    {
+      "horizon": 16,
+      "row": "p3",
+      "column": "p1",
+      "error_covariance_kw2": -43.235663809414426
+    },
+    {
+      "horizon": 16,
+      "row": "p3",
+      "column": "p2",
+      "error_covariance_kw2": 183.47826094231928
+    },
+    {
+      "horizon": 16,
+      "row": "p3",
+      "column": "p3",
+      "error_covariance_kw2": 339.8042609670552
+    },
+    {
+      "horizon": 32,
+      "row": "p1",
+      "column": "p1",
+      "error_covariance_kw2": 10805.02261299387
+    },
+    {
+      "horizon": 32,
+      "row": "p1",
+      "column": "p2",
+      "error_covariance_kw2": -22.59178426544419
+    },
+    {
+      "horizon": 32,
+      "row": "p1",
+      "column": "p3",
+      "error_covariance_kw2": 352.6618427526882
+    },
+    {
+      "horizon": 32,
+      "row": "p2",
+      "column": "p1",
+      "error_covariance_kw2": -22.59178426544419
+    },
+    {
+      "horizon": 32,
+      "row": "p2",
+      "column": "p2",
+      "error_covariance_kw2": 8368.984819933763
+    },
+    {
+      "horizon": 32,
+      "row": "p2",
+      "column": "p3",
+      "error_covariance_kw2": 355.97995943307484
+    },
+    {
+      "horizon": 32,
+      "row": "p3",
+      "column": "p1",
+      "error_covariance_kw2": 352.6618427526882
+    },
+    {
+      "horizon": 32,
+      "row": "p3",
+      "column": "p2",
+      "error_covariance_kw2": 355.97995943307484
+    },
+    {
+      "horizon": 32,
+      "row": "p3",
+      "column": "p3",
+      "error_covariance_kw2": 277.7846776153799
+    },
+    {
+      "horizon": 96,
+      "row": "p1",
+      "column": "p1",
+      "error_covariance_kw2": 8263.893083107112
+    },
+    {
+      "horizon": 96,
+      "row": "p1",
+      "column": "p2",
+      "error_covariance_kw2": -108.08457693404964
+    },
+    {
+      "horizon": 96,
+      "row": "p1",
+      "column": "p3",
+      "error_covariance_kw2": 306.92146511008605
+    },
+    {
+      "horizon": 96,
+      "row": "p2",
+      "column": "p1",
+      "error_covariance_kw2": -108.08457693404964
+    },
+    {
+      "horizon": 96,
+      "row": "p2",
+      "column": "p2",
+      "error_covariance_kw2": 4604.796563081947
+    },
+    {
+      "horizon": 96,
+      "row": "p2",
+      "column": "p3",
+      "error_covariance_kw2": 171.28163952260093
+    },
+    {
+      "horizon": 96,
+      "row": "p3",
+      "column": "p1",
+      "error_covariance_kw2": 306.92146511008605
+    },
+    {
+      "horizon": 96,
+      "row": "p3",
+      "column": "p2",
+      "error_covariance_kw2": 171.28163952260093
+    },
+    {
+      "horizon": 96,
+      "row": "p3",
+      "column": "p3",
+      "error_covariance_kw2": 221.41118198568597
+    }
+  ],
+  "t10_e3_groups": [
+    {
+      "horizon": 1,
+      "group": "changed_leader",
+      "n": 45,
+      "delta_rmse_contribution_kw": -0.22150744199925732
+    },
+    {
+      "horizon": 1,
+      "group": "same_leader",
+      "n": 2819,
+      "delta_rmse_contribution_kw": -0.71452869249733
+    },
+    {
+      "horizon": 1,
+      "group": "imputed_origin",
+      "n": 1,
+      "delta_rmse_contribution_kw": -0.009663066165671136
+    },
+    {
+      "horizon": 4,
+      "group": "changed_leader",
+      "n": 57,
+      "delta_rmse_contribution_kw": 0.17477262361519372
+    },
+    {
+      "horizon": 4,
+      "group": "same_leader",
+      "n": 2804,
+      "delta_rmse_contribution_kw": -0.6376574968452386
+    },
+    {
+      "horizon": 4,
+      "group": "imputed_origin",
+      "n": 4,
+      "delta_rmse_contribution_kw": 0.008316754641622428
+    },
+    {
+      "horizon": 16,
+      "group": "changed_leader",
+      "n": 60,
+      "delta_rmse_contribution_kw": -0.769307024093405
+    },
+    {
+      "horizon": 16,
+      "group": "same_leader",
+      "n": 2789,
+      "delta_rmse_contribution_kw": -0.6201386561601931
+    },
+    {
+      "horizon": 16,
+      "group": "imputed_origin",
+      "n": 16,
+      "delta_rmse_contribution_kw": 0.03784623382309108
+    },
+    {
+      "horizon": 32,
+      "group": "changed_leader",
+      "n": 61,
+      "delta_rmse_contribution_kw": 0.03127331029544064
+    },
+    {
+      "horizon": 32,
+      "group": "same_leader",
+      "n": 2788,
+      "delta_rmse_contribution_kw": -0.7536467326389313
+    },
+    {
+      "horizon": 32,
+      "group": "imputed_origin",
+      "n": 16,
+      "delta_rmse_contribution_kw": 0.04647298502674248
+    },
+    {
+      "horizon": 96,
+      "group": "changed_leader",
+      "n": 65,
+      "delta_rmse_contribution_kw": 0.7845030942749993
+    },
+    {
+      "horizon": 96,
+      "group": "same_leader",
+      "n": 2784,
+      "delta_rmse_contribution_kw": -0.4379934290214583
+    },
+    {
+      "horizon": 96,
+      "group": "imputed_origin",
+      "n": 16,
+      "delta_rmse_contribution_kw": -0.020346694913111838
+    }
+  ],
+  "t10_e3_ablation": [
+    {
+      "horizon": 1,
+      "n_usable": 2864,
+      "delta_rmse_kw": -0.9456992006622613
+    },
+    {
+      "horizon": 4,
+      "n_usable": 2861,
+      "delta_rmse_kw": -0.4545681185884263
+    },
+    {
+      "horizon": 16,
+      "n_usable": 2849,
+      "delta_rmse_kw": -1.3515994464304981
+    },
+    {
+      "horizon": 32,
+      "n_usable": 2849,
+      "delta_rmse_kw": -0.6759004373167556
+    },
+    {
+      "horizon": 96,
+      "n_usable": 2849,
+      "delta_rmse_kw": 0.32616297034044806
+    }
+  ],
+  "t10_variance_decomposition": [
+    {
+      "horizon": 1,
+      "variance_e3_kw2": 5262.46171967661
+    },
+    {
+      "horizon": 4,
+      "variance_e3_kw2": 10151.651817719354
+    },
+    {
+      "horizon": 16,
+      "variance_e3_kw2": 21281.094989740803
+    },
+    {
+      "horizon": 32,
+      "variance_e3_kw2": 20823.89214638365
+    },
+    {
+      "horizon": 96,
+      "variance_e3_kw2": 13830.337883572016
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "month": 7,
+    "horizon": 1,
+    "branch": "TimesNet",
+    "seed": 3407,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 1,
+    "branch": "TimesNet",
+    "seed": 2024,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 1,
+    "branch": "TimesNet",
+    "seed": 42,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 4,
+    "branch": "TimesNet",
+    "seed": 3407,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 4,
+    "branch": "TimesNet",
+    "seed": 2024,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 4,
+    "branch": "TimesNet",
+    "seed": 42,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 16,
+    "branch": "TimesNet",
+    "seed": 3407,
+    "rho_g": 0.96,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 16,
+    "branch": "TimesNet",
+    "seed": 2024,
+    "rho_g": 0.96,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 16,
+    "branch": "TimesNet",
+    "seed": 42,
+    "rho_g": 0.96,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 32,
+    "branch": "TimesNet",
+    "seed": 3407,
+    "rho_g": 0.96,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 32,
+    "branch": "TimesNet",
+    "seed": 2024,
+    "rho_g": 0.96,
+    "rho_s": 0.98,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 32,
+    "branch": "TimesNet",
+    "seed": 42,
+    "rho_g": 0.96,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 96,
+    "branch": "TimesNet",
+    "seed": 3407,
+    "rho_g": 0.9,
+    "rho_s": 0.98,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 96,
+    "branch": "TimesNet",
+    "seed": 2024,
+    "rho_g": 0.9,
+    "rho_s": 0.93,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  },
+  {
+    "month": 7,
+    "horizon": 96,
+    "branch": "TimesNet",
+    "seed": 42,
+    "rho_g": 0.96,
+    "rho_s": 0.98,
+    "alpha": 0.6,
+    "C_kW": 100.0
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "month": 3,
+    "horizon": 1,
+    "lambda_h": 0.95,
+    "gamma": 4.0,
+    "branches": [
+      {
+        "branch": "residual",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.93,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 2024,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 42,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      }
+    ]
+  },
+  {
+    "month": 3,
+    "horizon": 4,
+    "lambda_h": 0.725,
+    "gamma": 1.0,
+    "branches": [
+      {
+        "branch": "residual",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.93,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 2024,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 42,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      }
+    ]
+  },
+  {
+    "month": 3,
+    "horizon": 16,
+    "lambda_h": 0.175,
+    "gamma": 4.0,
+    "branches": [
+      {
+        "branch": "residual",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.93,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 2024,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 42,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.8,
+        "C_kW": 100.0
+      }
+    ]
+  },
+  {
+    "month": 3,
+    "horizon": 32,
+    "lambda_h": 0.225,
+    "gamma": 4.0,
+    "branches": [
+      {
+        "branch": "residual",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 2024,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 42,
+        "rho_g": 0.9,
+        "rho_s": 0.98,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      }
+    ]
+  },
+  {
+    "month": 3,
+    "horizon": 96,
+    "lambda_h": 0.7,
+    "gamma": 4.0,
+    "branches": [
+      {
+        "branch": "residual",
+        "seed": 3407,
+        "rho_g": 0.96,
+        "rho_s": 0.98,
+        "alpha": 0.6,
+        "C_kW": 60.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 3407,
+        "rho_g": 0.9,
+        "rho_s": 0.93,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 2024,
+        "rho_g": 0.9,
+        "rho_s": 0.93,
+        "alpha": 0.6,
+        "C_kW": 100.0
+      },
+      {
+        "branch": "DLinear",
+        "seed": 42,
+        "rho_g": 0.9,
+        "rho_s": 0.93,
+        "alpha": 0.6,
+        "C_kW": 60.0
+      }
+    ]
+  }
+]
